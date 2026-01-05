@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Methods Suite" parallel="methods" thread-count="10">
+
+    <test name="Mulitple Class">
+        <classes>
+            <class name="Test.Class1"/>
+            <class name="Test.Class2"/>
+            <class name="Test.Class3"/>
+            <class name="Test.Class4"/>
+            <class name="Test.Class5"/>
+            <class name="Test.Class6"/>
+            <class name="Test.Class7"/>
+            <class name="Test.Class8"/>
+            <class name="Test.Class9"/>
+            <class name="Test.Class10"/>
+        </classes>
+    </test>
+
+</suite>
